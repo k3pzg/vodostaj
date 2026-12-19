@@ -1,28 +1,23 @@
 {
-  "checked_at": "2026-12-19T13:02:53.263150+01:00",
+  "checked_at": "2026-12-19T18:02:02.357503+01:00",
   "sources": {
     "vodostaj": {
-      "status": "fallback",
-      "url": "https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491",
-      "count": 62,
-      "newest": "19.12.2026 13:00",
-      "age_hours": 0.05
+      "status": "error",
+      "error": "Dohvat nije uspio: https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=6&postajaID=43: HTTPSConnectionPool(host='mvodostaji.voda.hr', port=443): Max retries exceeded with url: /Home/PregledVodostajaPostaje?sektorID=4&bpID=6&postajaID=43 (Caused by NewConnectionError(\"HTTPSConnection(host='mvodostaji.voda.hr', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
     "protok": {
       "status": "error",
-      "error": "Dohvat nije uspio: https://mvodostaji.voda.hr/Home/PregledProtokaPostaje?sektorID=4&bpID=6&postajaID=43: 500 Server Error: Internal Server Error for url: https://mvodostaji.voda.hr/Home/PregledProtokaPostaje?sektorID=4&bpID=6&postajaID=43"
+      "error": "Dohvat nije uspio: https://mvodostaji.voda.hr/Home/PregledProtokaPostaje?sektorID=4&bpID=6&postajaID=43: HTTPSConnectionPool(host='mvodostaji.voda.hr', port=443): Max retries exceeded with url: /Home/PregledProtokaPostaje?sektorID=4&bpID=6&postajaID=43 (Caused by NewConnectionError(\"HTTPSConnection(host='mvodostaji.voda.hr', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     }
   },
   "source_errors": {
-    "vodostaj": "Dohvat nije uspio: https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=6&postajaID=43: 500 Server Error: Internal Server Error for url: https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=6&postajaID=43",
-    "protok": "Dohvat nije uspio: https://mvodostaji.voda.hr/Home/PregledProtokaPostaje?sektorID=4&bpID=6&postajaID=43: 500 Server Error: Internal Server Error for url: https://mvodostaji.voda.hr/Home/PregledProtokaPostaje?sektorID=4&bpID=6&postajaID=43"
+    "vodostaj": "Dohvat nije uspio: https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=6&postajaID=43: HTTPSConnectionPool(host='mvodostaji.voda.hr', port=443): Max retries exceeded with url: /Home/PregledVodostajaPostaje?sektorID=4&bpID=6&postajaID=43 (Caused by NewConnectionError(\"HTTPSConnection(host='mvodostaji.voda.hr', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+    "protok": "Dohvat nije uspio: https://mvodostaji.voda.hr/Home/PregledProtokaPostaje?sektorID=4&bpID=6&postajaID=43: HTTPSConnectionPool(host='mvodostaji.voda.hr', port=443): Max retries exceeded with url: /Home/PregledProtokaPostaje?sektorID=4&bpID=6&postajaID=43 (Caused by NewConnectionError(\"HTTPSConnection(host='mvodostaji.voda.hr', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
   },
   "fallback": {
-    "status": "ok",
+    "status": "error",
     "url": "https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491",
-    "added_hours": 6,
-    "newest": "19.12.2026 13:00",
-    "age_hours": 0.05
+    "error": "Dohvat nije uspio: https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491: HTTPSConnectionPool(host='mvodostaji.voda.hr', port=443): Max retries exceeded with url: /Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491 (Caused by NewConnectionError(\"HTTPSConnection(host='mvodostaji.voda.hr', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
   },
   "estimated_flow": {
     "count": 1022,
@@ -35,83 +30,18 @@
       "flow_m3s": 0.46
     }
   },
-  "unpaired_source_hours": [
-    "17.12.2026 00:00",
-    "17.12.2026 01:00",
-    "17.12.2026 02:00",
-    "17.12.2026 03:00",
-    "17.12.2026 04:00",
-    "17.12.2026 05:00",
-    "17.12.2026 06:00",
-    "17.12.2026 07:00",
-    "17.12.2026 08:00",
-    "17.12.2026 09:00",
-    "17.12.2026 10:00",
-    "17.12.2026 11:00",
-    "17.12.2026 12:00",
-    "17.12.2026 13:00",
-    "17.12.2026 14:00",
-    "17.12.2026 15:00",
-    "17.12.2026 16:00",
-    "17.12.2026 17:00",
-    "17.12.2026 18:00",
-    "17.12.2026 19:00",
-    "17.12.2026 20:00",
-    "17.12.2026 21:00",
-    "17.12.2026 22:00",
-    "17.12.2026 23:00",
-    "18.12.2026 00:00",
-    "18.12.2026 01:00",
-    "18.12.2026 02:00",
-    "18.12.2026 03:00",
-    "18.12.2026 04:00",
-    "18.12.2026 05:00",
-    "18.12.2026 06:00",
-    "18.12.2026 07:00",
-    "18.12.2026 08:00",
-    "18.12.2026 09:00",
-    "18.12.2026 10:00",
-    "18.12.2026 11:00",
-    "18.12.2026 12:00",
-    "18.12.2026 13:00",
-    "18.12.2026 14:00",
-    "18.12.2026 15:00",
-    "18.12.2026 16:00",
-    "18.12.2026 17:00",
-    "18.12.2026 18:00",
-    "18.12.2026 19:00",
-    "18.12.2026 20:00",
-    "18.12.2026 21:00",
-    "18.12.2026 22:00",
-    "18.12.2026 23:00",
-    "19.12.2026 00:00",
-    "19.12.2026 01:00",
-    "19.12.2026 02:00",
-    "19.12.2026 03:00",
-    "19.12.2026 04:00",
-    "19.12.2026 05:00",
-    "19.12.2026 06:00",
-    "19.12.2026 07:00",
-    "19.12.2026 08:00",
-    "19.12.2026 09:00",
-    "19.12.2026 10:00",
-    "19.12.2026 11:00",
-    "19.12.2026 12:00",
-    "19.12.2026 13:00"
-  ],
-  "new_rows": 6,
-  "changed_rows": 6,
+  "unpaired_source_hours": [],
+  "new_rows": 0,
+  "changed_rows": 0,
   "timezone": "Europe/Zagreb",
   "lookback_hours": 168,
   "max_age_hours": 3,
   "missing": {
-    "VODOSTAJ": [],
+    "VODOSTAJ": [
+      "19.12.2026 14:00",
+      "19.12.2026 15:00"
+    ],
     "PROTOK": [
-      "12.12.2026 13:00",
-      "12.12.2026 14:00",
-      "12.12.2026 15:00",
-      "12.12.2026 16:00",
-      "12.12.2026 17:00",
       "12.12.2026 18:00",
       "12.12.2026 19:00",
       "12.12.2026 20:00",
@@ -275,22 +205,25 @@
       "19.12.2026 10:00",
       "19.12.2026 11:00",
       "19.12.2026 12:00",
-      "19.12.2026 13:00"
+      "19.12.2026 13:00",
+      "19.12.2026 14:00",
+      "19.12.2026 15:00"
     ]
   },
   "freshness_errors": {
-    "PROTOK": "Nesvježi ili budući podaci: ('06.11.2026', '11:00'), starost 1034.05 h"
+    "VODOSTAJ": "Nesvježi ili budući podaci: ('19.12.2026', '13:00'), starost 5.03 h",
+    "PROTOK": "Nesvježi ili budući podaci: ('06.11.2026', '11:00'), starost 1039.03 h"
   },
   "total_rows": 6512,
-  "status": "degraded",
+  "status": "error",
   "latest": {
     "VODOSTAJ": {
       "time": "19.12.2026 13:00",
-      "age_hours": 0.05
+      "age_hours": 5.03
     },
     "PROTOK": {
       "time": "06.11.2026 11:00",
-      "age_hours": 1034.05
+      "age_hours": 1039.03
     }
   }
 }
