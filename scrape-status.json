@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-20T05:49:39.720354+01:00",
+  "checked_at": "2026-12-20T11:45:07.579246+01:00",
   "sources": {
     "vodostaj": {
       "status": "fallback",
       "url": "https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491",
-      "count": 55,
-      "newest": "20.12.2026 06:00",
-      "age_hours": -0.17
+      "count": 60,
+      "newest": "20.12.2026 11:00",
+      "age_hours": 0.75
     },
     "protok": {
       "status": "error",
@@ -21,18 +21,18 @@
     "status": "ok",
     "url": "https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491",
     "added_hours": 5,
-    "newest": "20.12.2026 06:00",
-    "age_hours": -0.17
+    "newest": "20.12.2026 11:00",
+    "age_hours": 0.75
   },
   "estimated_flow": {
-    "count": 1039,
+    "count": 1044,
     "unsupported_hours": 0,
     "model_id": "d9429d2e6ccdf435",
     "latest": {
       "date": "20.12.2026",
-      "time": "06:00",
-      "water_cm": 21.0,
-      "flow_m3s": 0.41
+      "time": "11:00",
+      "water_cm": 22.0,
+      "flow_m3s": 0.46
     }
   },
   "unpaired_source_hours": [
@@ -90,7 +90,12 @@
     "20.12.2026 03:00",
     "20.12.2026 04:00",
     "20.12.2026 05:00",
-    "20.12.2026 06:00"
+    "20.12.2026 06:00",
+    "20.12.2026 07:00",
+    "20.12.2026 08:00",
+    "20.12.2026 09:00",
+    "20.12.2026 10:00",
+    "20.12.2026 11:00"
   ],
   "new_rows": 5,
   "changed_rows": 5,
@@ -100,12 +105,6 @@
   "missing": {
     "VODOSTAJ": [],
     "PROTOK": [
-      "13.12.2026 05:00",
-      "13.12.2026 06:00",
-      "13.12.2026 07:00",
-      "13.12.2026 08:00",
-      "13.12.2026 09:00",
-      "13.12.2026 10:00",
       "13.12.2026 11:00",
       "13.12.2026 12:00",
       "13.12.2026 13:00",
@@ -268,22 +267,28 @@
       "20.12.2026 02:00",
       "20.12.2026 03:00",
       "20.12.2026 04:00",
-      "20.12.2026 05:00"
+      "20.12.2026 05:00",
+      "20.12.2026 06:00",
+      "20.12.2026 07:00",
+      "20.12.2026 08:00",
+      "20.12.2026 09:00",
+      "20.12.2026 10:00",
+      "20.12.2026 11:00"
     ]
   },
   "freshness_errors": {
-    "PROTOK": "Nesvježi ili budući podaci: ('06.11.2026', '11:00'), starost 1050.83 h"
+    "PROTOK": "Nesvježi ili budući podaci: ('06.11.2026', '11:00'), starost 1056.75 h"
   },
-  "total_rows": 6529,
+  "total_rows": 6534,
   "status": "degraded",
   "latest": {
     "VODOSTAJ": {
-      "time": "20.12.2026 06:00",
-      "age_hours": -0.17
+      "time": "20.12.2026 11:00",
+      "age_hours": 0.75
     },
     "PROTOK": {
       "time": "06.11.2026 11:00",
-      "age_hours": 1050.83
+      "age_hours": 1056.75
     }
   }
 }
