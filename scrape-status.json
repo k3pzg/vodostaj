@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-23T01:25:20.371986+01:00",
+  "checked_at": "2026-12-23T08:10:04.893188+01:00",
   "sources": {
     "vodostaj": {
       "status": "fallback",
       "url": "https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491",
-      "count": 50,
-      "newest": "23.12.2026 01:00",
-      "age_hours": 0.42
+      "count": 57,
+      "newest": "23.12.2026 08:00",
+      "age_hours": 0.17
     },
     "protok": {
       "status": "error",
@@ -20,19 +20,19 @@
   "fallback": {
     "status": "ok",
     "url": "https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491",
-    "added_hours": 13,
-    "newest": "23.12.2026 01:00",
-    "age_hours": 0.42
+    "added_hours": 7,
+    "newest": "23.12.2026 08:00",
+    "age_hours": 0.17
   },
   "estimated_flow": {
-    "count": 1106,
+    "count": 1113,
     "unsupported_hours": 0,
     "model_id": "d9429d2e6ccdf435",
     "latest": {
       "date": "23.12.2026",
-      "time": "01:00",
-      "water_cm": 27.0,
-      "flow_m3s": 0.73
+      "time": "08:00",
+      "water_cm": 26.0,
+      "flow_m3s": 0.68
     }
   },
   "unpaired_source_hours": [
@@ -85,23 +85,23 @@
     "22.12.2026 22:00",
     "22.12.2026 23:00",
     "23.12.2026 00:00",
-    "23.12.2026 01:00"
+    "23.12.2026 01:00",
+    "23.12.2026 02:00",
+    "23.12.2026 03:00",
+    "23.12.2026 04:00",
+    "23.12.2026 05:00",
+    "23.12.2026 06:00",
+    "23.12.2026 07:00",
+    "23.12.2026 08:00"
   ],
-  "new_rows": 13,
-  "changed_rows": 13,
+  "new_rows": 7,
+  "changed_rows": 7,
   "timezone": "Europe/Zagreb",
   "lookback_hours": 168,
   "max_age_hours": 3,
   "missing": {
     "VODOSTAJ": [],
     "PROTOK": [
-      "16.12.2026 01:00",
-      "16.12.2026 02:00",
-      "16.12.2026 03:00",
-      "16.12.2026 04:00",
-      "16.12.2026 05:00",
-      "16.12.2026 06:00",
-      "16.12.2026 07:00",
       "16.12.2026 08:00",
       "16.12.2026 09:00",
       "16.12.2026 10:00",
@@ -263,22 +263,29 @@
       "22.12.2026 22:00",
       "22.12.2026 23:00",
       "23.12.2026 00:00",
-      "23.12.2026 01:00"
+      "23.12.2026 01:00",
+      "23.12.2026 02:00",
+      "23.12.2026 03:00",
+      "23.12.2026 04:00",
+      "23.12.2026 05:00",
+      "23.12.2026 06:00",
+      "23.12.2026 07:00",
+      "23.12.2026 08:00"
     ]
   },
   "freshness_errors": {
-    "PROTOK": "Nesvježi ili budući podaci: ('06.11.2026', '11:00'), starost 1118.42 h"
+    "PROTOK": "Nesvježi ili budući podaci: ('06.11.2026', '11:00'), starost 1125.17 h"
   },
-  "total_rows": 6596,
+  "total_rows": 6603,
   "status": "degraded",
   "latest": {
     "VODOSTAJ": {
-      "time": "23.12.2026 01:00",
-      "age_hours": 0.42
+      "time": "23.12.2026 08:00",
+      "age_hours": 0.17
     },
     "PROTOK": {
       "time": "06.11.2026 11:00",
-      "age_hours": 1118.42
+      "age_hours": 1125.17
     }
   }
 }
