@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-27T15:30:08.739543+01:00",
+  "checked_at": "2026-12-27T20:40:13.611918+01:00",
   "sources": {
     "vodostaj": {
       "status": "stale",
       "url": "https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491",
       "count": 10,
       "newest": "25.12.2026 09:00",
-      "age_hours": 54.5
+      "age_hours": 59.67
     },
     "protok": {
       "status": "error",
@@ -22,7 +22,7 @@
     "url": "https://mvodostaji.voda.hr/Home/PregledVodostajaPostaje?sektorID=4&bpID=0&postajaID=1491",
     "added_hours": 0,
     "newest": "25.12.2026 09:00",
-    "age_hours": 54.5
+    "age_hours": 59.67
   },
   "estimated_flow": {
     "count": 1162,
@@ -104,14 +104,14 @@
       "27.12.2026 09:00",
       "27.12.2026 10:00",
       "27.12.2026 11:00",
-      "27.12.2026 12:00"
+      "27.12.2026 12:00",
+      "27.12.2026 13:00",
+      "27.12.2026 14:00",
+      "27.12.2026 15:00",
+      "27.12.2026 16:00",
+      "27.12.2026 17:00"
     ],
     "PROTOK": [
-      "20.12.2026 15:00",
-      "20.12.2026 16:00",
-      "20.12.2026 17:00",
-      "20.12.2026 18:00",
-      "20.12.2026 19:00",
       "20.12.2026 20:00",
       "20.12.2026 21:00",
       "20.12.2026 22:00",
@@ -272,23 +272,28 @@
       "27.12.2026 09:00",
       "27.12.2026 10:00",
       "27.12.2026 11:00",
-      "27.12.2026 12:00"
+      "27.12.2026 12:00",
+      "27.12.2026 13:00",
+      "27.12.2026 14:00",
+      "27.12.2026 15:00",
+      "27.12.2026 16:00",
+      "27.12.2026 17:00"
     ]
   },
   "freshness_errors": {
-    "VODOSTAJ": "Nesvježi ili budući podaci: ('25.12.2026', '09:00'), starost 54.50 h",
-    "PROTOK": "Nesvježi ili budući podaci: ('06.11.2026', '11:00'), starost 1228.50 h"
+    "VODOSTAJ": "Nesvježi ili budući podaci: ('25.12.2026', '09:00'), starost 59.67 h",
+    "PROTOK": "Nesvježi ili budući podaci: ('06.11.2026', '11:00'), starost 1233.67 h"
   },
   "total_rows": 6652,
   "status": "degraded",
   "latest": {
     "VODOSTAJ": {
       "time": "25.12.2026 09:00",
-      "age_hours": 54.5
+      "age_hours": 59.67
     },
     "PROTOK": {
       "time": "06.11.2026 11:00",
-      "age_hours": 1228.5
+      "age_hours": 1233.67
     }
   }
 }
